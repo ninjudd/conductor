@@ -1,0 +1,15 @@
+{
+  "name": "conductor",
+  "displayName": "Conductor",
+  "version": "0.1.0",
+  "description": "Coordinate multiple coding agents through a shared Slack channel",
+  "author": {
+    "name": "Justin Balthrop",
+    "url": "https://github.com/ninjudd"
+  },
+  "homepage": "https://github.com/ninjudd/conductor",
+  "repository": "https://github.com/ninjudd/conductor",
+  "license": "MIT",
+  "keywords": ["agents", "coordination", "slack", "multi-agent", "claims"],
+  "skills": "./skills/"
+}

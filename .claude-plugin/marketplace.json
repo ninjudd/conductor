@@ -1,0 +1,15 @@
+{
+  "name": "conductor",
+  "description": "Slack-channel coordination protocol for multi-agent campaigns",
+  "owner": {
+    "name": "Justin Balthrop"
+  },
+  "plugins": [
+    {
+      "name": "conductor",
+      "source": ".",
+      "category": "Productivity",
+      "tags": ["agents", "coordination", "slack", "multi-agent"]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Per-machine campaign state (watcher checkpoints, session identities, held
+# claims) never belongs in the repository.
+.conductor/
+*.bak
+*.bak.*
+.DS_Store
