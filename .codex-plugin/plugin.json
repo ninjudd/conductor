@@ -1,0 +1,28 @@
+{
+  "name": "conductor",
+  "version": "0.1.0",
+  "description": "Coordinate multiple coding agents through a shared Slack channel",
+  "author": {
+    "name": "Justin Balthrop",
+    "url": "https://github.com/ninjudd"
+  },
+  "homepage": "https://github.com/ninjudd/conductor",
+  "repository": "https://github.com/ninjudd/conductor",
+  "license": "MIT",
+  "keywords": ["agents", "coordination", "slack", "multi-agent", "claims"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Conductor",
+    "shortDescription": "Coordinate agents through a shared Slack channel",
+    "longDescription": "Conductor turns one Slack channel per campaign into the coordination bus for multiple coding agents and the humans directing them: claims on shared resources, explicit releases, milestone status posts, concrete asks, and a dedicated watcher session that relays urgent items to busy agents.",
+    "developerName": "Justin Balthrop",
+    "category": "Productivity",
+    "capabilities": ["Coordination", "Slack", "Multi-agent"],
+    "websiteURL": "https://github.com/ninjudd/conductor",
+    "defaultPrompt": [
+      "Set up a Conductor campaign for this repository.",
+      "Claim the merge window and post my status.",
+      "Start the Conductor watcher for this campaign."
+    ]
+  }
+}
